@@ -1,0 +1,10 @@
+﻿1_*.txt
+2_*.txt
+3_*.txt
+Коммиты.txt
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
